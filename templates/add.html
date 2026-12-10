@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Item</title>
+</head>
+<body>
+  <h1>Add Item</h1>
+
+  <form method="post" action="{{ url_for('add_item') }}">
+    <p>
+      <label>Title:<br>
+        <input type="text" name="title" required>
+      </label>
+    </p>
+    <p>
+      <label>Category:<br>
+        <input type="text" name="category">
+      </label>
+    </p>
+    <p>
+      <label>Notes:<br>
+        <input type="text" name="notes">
+      </label>
+    </p>
+    <button type="submit">Save</button>
+    <a href="{{ url_for('index') }}">Back</a>
+  </form>
+</body>
+</html>
